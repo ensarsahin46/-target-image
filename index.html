@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- merkezden dışa doğru dairesel renk geçisi için radial gradient kullandik -->  
+  <meta charset="UTF-8">
+  <title>CSS Target</title>
+  <style>
+    body {
+      background: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .target {
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      background: 
+        radial-gradient(circle, 
+          #c49a6c 0 15%, 
+          transparent 15% 30%, 
+          #c49a6c 30% 45%, 
+          transparent 45% 60%, 
+          #c49a6c 60% 75%, 
+          transparent 75% 90%, 
+          #c49a6c 90% 100%);
+    }
+  </style>
+</head>
+<body>
+  <div class="target"></div>
+</body>
+</html>
